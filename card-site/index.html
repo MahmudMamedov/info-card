@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алексей Петров | Сайт-визитка</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем иконки (Font Awesome для примера) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Подключаем красивый шрифт Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">A.P.</a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#about" class="nav-link">Обо мне</a></li>
+                    <li><a href="#skills" class="nav-link">Навыки</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Открыть меню">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция Герой -->
+        <section id="home" class="section hero">
+            <div class="container">
+                <h1 class="hero-title">Алексей <span class="highlight">Петров</span></h1>
+                <p class="hero-subtitle">Senior Full-Stack Разработчик & Консультант</p>
+                <p class="hero-desc">Создаю быстрые, надежные и интуитивно понятные цифровые решения для бизнеса. Более 8 лет опыта.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Связаться со мной</a>
+                    <a href="#about" class="btn btn-secondary">Узнать больше</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция Обо мне -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about-content">
+                    <div class="about-img">
+                        <!-- Замените на реальное изображение -->
+                        <div class="img-placeholder"></div>
+                    </div>
+                    <div class="about-text">
+                        <p>Привет! Я Алексей, ведущий разработчик с глубокой экспертизой в современных веб-технологиях.</p>
+                        <p>Специализируюсь на создании высоконагруженных приложений с использованием React, Node.js и облачных сервисов. Помогаю компаниям оптимизировать процессы, снижать затраты и увеличивать конверсию через технологические решения.</p>
+                        <p>Мой подход основан на чистом коде, тестировании и постоянном диалоге с клиентом.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция Навыки -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section-title">Мои экспертизы</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Веб-разработка</h3>
+                        <p>Полный цикл: от дизайна и фронтенда (HTML/CSS/JS, React) до бэкенда (Node.js, Python) и базы данных.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Прогрессивные приложения (PWA)</h3>
+                        <p>Создание приложений, которые работают офлайн, быстро загружаются и чувствуются как нативные.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Технический консалтинг</h3>
+                        <p>Анализ инфраструктуры, архитектурные решения, аудит кода и планирование развития IT-продуктов.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция Контакты -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Давайте работать вместе</h2>
+                <div class="contact-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Ваш Email" required>
+                        <textarea placeholder="Ваше сообщение..." rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </form>
+                    <div class="contact-info">
+                        <h3>Контактная информация</h3>
+                        <p><i class="fas fa-envelope"></i> alexey.petrov@example.com</p>
+                        <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Москва, Россия</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> Алексей Петров. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="#home">Главная</a> |
+                <a href="#about">Обо мне</a> |
+                <a href="#contact">Контакты</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
